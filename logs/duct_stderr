@@ -1,0 +1,164 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-18 13:10:35,510 [    INFO] Validating 44 files
+2026-12-18 13:10:45,557 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:10:45,561 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:10:45,563 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:10:45,651 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:10:45,667 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:10:46,086 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:10:46,234 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:10:46,507 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-18 13:10:47,093 [    INFO] [1/44] sub-CG538/sub-CG538_ses-Recordings-from-animal-CG538-on-27-Jun-2023_obj-19zzhnt_icephys.nwb: 1 issue
+2026-12-18 13:10:47,093 [    INFO] [2/44] sub-CC396/sub-CC396_ses-Recordings-from-animal-CC396-on-14-Dec-2022_obj-1hmdesz_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-18 13:10:47,277 [    INFO] [3/44] sub-CC356/sub-CC356_ses-Recordings-from-animal-CC356-on-01-Nov-2022_obj-1qqwr0w_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-18 13:10:47,489 [    INFO] [4/44] sub-CC356/sub-CC356_ses-Recordings-from-animal-CC356-on-01-Nov-2022_obj-1xwq17b_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-18 13:10:47,606 [    INFO] [5/44] sub-CC396/sub-CC396_ses-Recordings-from-animal-CC396-on-14-Dec-2022_obj-1ztm07_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-18 13:10:47,900 [    INFO] [6/44] sub-CG538/sub-CG538_ses-Recordings-from-animal-CG538-on-27-Jun-2023_obj-1uq0hs5_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-18 13:10:47,922 [    INFO] [7/44] sub-CC356/sub-CC356_ses-Recordings-from-animal-CC356-on-01-Nov-2022_obj-11a95qd_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-18 13:10:48,822 [    INFO] [8/44] sub-CG539/sub-CG539_ses-Recordings-from-animal-CG539-on-28-Jun-2023_obj-1xdchl8_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-18 13:10:51,991 [    INFO] [9/44] sub-CG539/sub-CG539_ses-Recordings-from-animal-CG539-on-28-Jun-2023_obj-ju726b_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-18 13:10:52,148 [    INFO] [10/44] sub-CC399/sub-CC399_ses-Recordings-from-animal-CC399-on-15-Dec-2022_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-18 13:10:52,229 [    INFO] [11/44] sub-CC317/sub-CC317_ses-Recordings-from-animal-CC317-on-13-Sep-2022_obj-19x5bzm_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-18 13:10:52,408 [    INFO] [12/44] sub-CG382/sub-CG382_ses-Recordings-from-animal-CG382-on-06-Apr-2022_obj-1cpgcpr_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-18 13:10:52,507 [    INFO] [13/44] sub-CC357/sub-CC357_ses-Recordings-from-animal-CC357-on-02-Nov-2022_obj-m3ho9c_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-18 13:10:52,561 [    INFO] [14/44] sub-CG354/sub-CG354_ses-Recordings-from-animal-CG354-on-16-Mar-2022_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-18 13:10:52,809 [    INFO] [15/44] sub-CG382/sub-CG382_ses-Recordings-from-animal-CG382-on-06-Apr-2022_obj-1jdeqq1_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-18 13:10:52,885 [    INFO] [16/44] sub-CC317/sub-CC317_ses-Recordings-from-animal-CC317-on-13-Sep-2022_obj-1bu4w31_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-18 13:10:55,538 [    INFO] [17/44] sub-CG355/sub-CG355_ses-Recordings-from-animal-CG355-on-17-Mar-2022_obj-13slprt_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-18 13:10:56,261 [    INFO] [18/44] sub-CC357/sub-CC357_ses-Recordings-from-animal-CC357-on-02-Nov-2022_obj-1ngunrr_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-18 13:10:57,135 [    INFO] [19/44] sub-CC328/sub-CC328_ses-Recordings-from-animal-CC328-on-04-Oct-2022_obj-1xzxfc6_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-18 13:10:57,247 [    INFO] [20/44] sub-CC328/sub-CC328_ses-Recordings-from-animal-CC328-on-04-Oct-2022_obj-1ta2yam_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-18 13:10:57,369 [    INFO] [21/44] sub-CC331/sub-CC331_ses-Recordings-from-animal-CC331-on-25-Oct-2022_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-18 13:10:57,420 [    INFO] [22/44] sub-CG383/sub-CG383_ses-Recordings-from-animal-CG383-on-02-Jun-2022_obj-1epq7li_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-18 13:10:57,483 [    INFO] [23/44] sub-CG383/sub-CG383_ses-Recordings-from-animal-CG383-on-02-Jun-2022_obj-tf3xp2_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-18 13:10:57,914 [    INFO] [24/44] sub-CG355/sub-CG355_ses-Recordings-from-animal-CG355-on-17-Mar-2022_obj-9xqpr4_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-18 13:10:59,798 [    INFO] [25/44] sub-CC330/sub-CC330_ses-Recordings-from-animal-CC330-on-06-Oct-2022_obj-w5boab_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-18 13:11:00,591 [    INFO] [26/44] sub-CC330/sub-CC330_ses-Recordings-from-animal-CC330-on-06-Oct-2022_obj-uod0eh_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-18 13:11:01,419 [    INFO] [27/44] sub-CC318/sub-CC318_ses-Recordings-from-animal-CC318-on-15-Sep-2022_obj-jmk5ra_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-18 13:11:02,385 [    INFO] [28/44] sub-CC318/sub-CC318_ses-Recordings-from-animal-CC318-on-14-Sep-2022_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-18 13:11:02,557 [    INFO] [29/44] sub-CC318/sub-CC318_ses-Recordings-from-animal-CC318-on-15-Sep-2022_obj-1mfd79q_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-18 13:11:02,726 [    INFO] [30/44] sub-CC318/sub-CC318_ses-Recordings-from-animal-CC318-on-15-Sep-2022_obj-xdjcp9_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-18 13:11:04,034 [    INFO] [31/44] sub-CG398/sub-CG398_ses-Recordings-from-animal-CG398-on-07-Jun-2022_obj-1d5xisz_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-18 13:11:05,482 [    INFO] [32/44] sub-CG398/sub-CG398_ses-Recordings-from-animal-CG398-on-07-Jun-2022_obj-r066hs_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-18 13:11:05,496 [    INFO] [33/44] sub-CG463/sub-CG463_ses-Recordings-from-animal-CG463-on-27-Jul-2022_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-18 13:11:05,833 [    INFO] [34/44] sub-CG398/sub-CG398_ses-Recordings-from-animal-CG398-on-07-Jun-2022_obj-euj4y0_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-18 13:11:06,695 [    INFO] [35/44] sub-CG398/sub-CG398_ses-Recordings-from-animal-CG398-on-07-Jun-2022_obj-rh9a9t_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-18 13:11:06,949 [    INFO] [36/44] sub-CG439/sub-CG439_ses-Recordings-from-animal-CG439-on-19-Jul-2022_obj-1pr7f3q_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-18 13:11:07,058 [    INFO] [37/44] sub-CG439/sub-CG439_ses-Recordings-from-animal-CG439-on-19-Jul-2022_obj-1ltg832_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-18 13:11:07,233 [    INFO] [38/44] sub-CG439/sub-CG439_ses-Recordings-from-animal-CG439-on-19-Jul-2022_obj-1y7zbtp_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-18 13:11:08,874 [    INFO] [39/44] sub-CG439/sub-CG439_ses-Recordings-from-animal-CG439-on-19-Jul-2022_obj-1pw78jj_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-18 13:11:09,173 [    INFO] [40/44] sub-CG440/sub-CG440_ses-Recordings-from-animal-CG440-on-20-Jul-2022_obj-1k25yoe_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-18 13:11:10,823 [    INFO] [41/44] sub-CG438/sub-CG438_ses-Recordings-from-animal-CG438-on-21-Jul-2022_obj-877j9h_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-18 13:11:10,945 [    INFO] [42/44] sub-CG440/sub-CG440_ses-Recordings-from-animal-CG440-on-20-Jul-2022_obj-db48mx_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-18 13:11:11,228 [    INFO] [43/44] sub-CC319/sub-CC319_ses-Recordings-from-animal-CC319-on-15-Sep-2022_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-18 13:11:12,687 [    INFO] [44/44] sub-CG438/sub-CG438_ses-Recordings-from-animal-CG438-on-21-Jul-2022_obj-2uhtyy_icephys.nwb: 1 issue
+2026-12-18 13:11:14,065 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 88
+By severity:
+  WARNING: 44
+  INFO: 44
+By validator:
+  dandi: 44
+  nwbinspector: 44
+By standard:
+  DANDI-LAYOUT: 44
+  N/A: 44
+2026-12-18 13:11:14,066 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.18-13.10.33Z-3921.log
+2026-12-18 13:11:14,892 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.18-13.11.14Z-15181.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
